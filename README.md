@@ -15,7 +15,6 @@ The objective of this service is to:
 
 5. Provide retry for notifications that have failed to be sent. This applies to notifications destined for the HMRC pull queue as well as pushing to external clients. 
 
-
 ## Development Setup
 - This microservice requires mongoDB 4.+
 - Run locally: `sbt run` which runs on port `9821` by default
@@ -58,7 +57,6 @@ For Customs Notification API documentation, see [here](https://developer.service
 |---------------------------------------|:-----------------:|---------------------------------------|
 | `/customs-notification/test-only/all` |      DELETE       | Endpoint to delete all notifications. |
 
-
 ## Configuration for Internal Clients
 
 Internal HMRC teams that have applications that receive Notifications need to have their client Ids added to the configuration.
@@ -67,7 +65,6 @@ The entries should be in the following format:
  
     push.internal.clientIds.0 = "ClientIdOne"
     push.internal.clientIds.1 = "ClientIdTwo"
-  
 
 ## HTTP return codes
 
@@ -90,7 +87,6 @@ The entries should be in the following format:
 | 204           | If remove blocked flags modifies some notifications                                                |
 | 404           | If delete blocked flags request fails to remove any blocked flags.                                 |
 | 500           | In case of a system error such as time out, server down etc. ,this HTTP status code will be returned.|
-  
 
 ## Request Structure
 
